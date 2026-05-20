@@ -1,0 +1,627 @@
+{
+  "meta": {
+    "name": "Sanaa Office CRM",
+    "version": "1.0.0",
+    "createdAt": "2026-05-20T23:25:08.327Z",
+    "updatedAt": "2026-05-20T23:25:08.327Z",
+    "demoCredentials": {
+      "email": "admin@sanaa.office",
+      "password": "Sanaa@2026"
+    }
+  },
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Amina Hassan",
+      "email": "admin@sanaa.office",
+      "role": "admin",
+      "department": "Leadership",
+      "title": "Office Director",
+      "phone": "+967 1 555 010",
+      "avatar": "AH",
+      "status": "active",
+      "passwordHash": "24445a29cd67175e2edd8aad18ba90da:5b1f10b37dd5dd1ad2099f4832bc0be4ae98bf9c286a72457bb886de04a28588adbb1b488a18c6ad3b8c05cc9010287a4481a7302a5d5a9d6c30522a3b9857c9",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "usr_ops",
+      "name": "Omar Al-Sheikh",
+      "email": "operations@sanaa.office",
+      "role": "manager",
+      "department": "Operations",
+      "title": "Operations Manager",
+      "phone": "+967 1 555 011",
+      "avatar": "OA",
+      "status": "active",
+      "passwordHash": "ea94b1c9ee9b4c05e227a634528a00e5:3cc93a81f4dad63df92d91babf6d396e3051921d428d2432d446ff96926f5c4f0d70fddae8370465778dda4e35274ab71b18b946f58bb12212c678ef043e7451",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "usr_sales",
+      "name": "Lina Nasser",
+      "email": "sales@sanaa.office",
+      "role": "manager",
+      "department": "Sales",
+      "title": "Sales Lead",
+      "phone": "+967 1 555 012",
+      "avatar": "LN",
+      "status": "active",
+      "passwordHash": "d840cef84cbb4ed5ee2986d23453bed5:cf1f7d3dcf98fd188addfe4519e996816128461b13d2f4160704c60a89f3d976fc5a88d22727b13ad75115fe9da1d32b507607612589bdd1957f8412cc37aae6",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "usr_design",
+      "name": "Faris Saleh",
+      "email": "design@sanaa.office",
+      "role": "staff",
+      "department": "Design",
+      "title": "Senior Designer",
+      "phone": "+967 1 555 013",
+      "avatar": "FS",
+      "status": "active",
+      "passwordHash": "8a76d2fb54ef8637a96f3314833dfda9:b084a0b7ab074c7955742944d4dba121b06ac5d7052eb6bed491dae86b463f282a7089859400436d1be74c84f205903422f2da7a58014fd4887641d4b2e15647",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "usr_finance",
+      "name": "Mariam Qasim",
+      "email": "finance@sanaa.office",
+      "role": "staff",
+      "department": "Finance",
+      "title": "Accountant",
+      "phone": "+967 1 555 014",
+      "avatar": "MQ",
+      "status": "active",
+      "passwordHash": "3b94dc912fb0bf5bb46043f79962df4d:757a5708a51ff57d84f0a7575b2ddcdab87556ac1f74d9c19bcb4a55627a1bbe31bcf0f990563e2f137f211e0d1c6f1f024882ee5982de98e628ed67d1028989",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "usr_projects",
+      "name": "Yousef Karim",
+      "email": "projects@sanaa.office",
+      "role": "staff",
+      "department": "Projects",
+      "title": "Project Coordinator",
+      "phone": "+967 1 555 015",
+      "avatar": "YK",
+      "status": "active",
+      "passwordHash": "e0f53c3fa8459407322a278b9065711c:b07358610fa10e978ed4eba7db761de0393facabc7d5cd947b2e14c2e938d915c008888bc227e653eb80ff6b1edff4fa985812ca057f1e1c19b6f9f31206ea21",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "usr_hr",
+      "name": "Noor Ahmed",
+      "email": "hr@sanaa.office",
+      "role": "staff",
+      "department": "People",
+      "title": "HR Officer",
+      "phone": "+967 1 555 016",
+      "avatar": "NA",
+      "status": "active",
+      "passwordHash": "4ad1ec9a1a62c1b94c98b59ce5e9e91b:e968e041336062eef75887667a709d9dd142361d2aad1418cce020caa557a390a2e1b31f53c5ef89e4ef64e45870265dc216f65907545e326bb9ace9493138c4",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    }
+  ],
+  "boards": [
+    {
+      "id": "brd_ops",
+      "name": "Sanaa Office Operations",
+      "description": "Daily internal work, facilities, HR, finance, and admin tasks.",
+      "color": "#2563eb",
+      "ownerId": "usr_ops",
+      "members": [
+        "usr_admin",
+        "usr_ops",
+        "usr_sales",
+        "usr_design",
+        "usr_finance",
+        "usr_projects",
+        "usr_hr"
+      ],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "brd_clients",
+      "name": "Client Delivery Projects",
+      "description": "Implementation work for client accounts and active deals.",
+      "color": "#7c3aed",
+      "ownerId": "usr_projects",
+      "members": [
+        "usr_admin",
+        "usr_sales",
+        "usr_design",
+        "usr_projects",
+        "usr_finance"
+      ],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    }
+  ],
+  "columns": [
+    {
+      "id": "col_ops_backlog",
+      "boardId": "brd_ops",
+      "name": "Backlog",
+      "position": 0,
+      "color": "#64748b"
+    },
+    {
+      "id": "col_ops_week",
+      "boardId": "brd_ops",
+      "name": "This Week",
+      "position": 1,
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "col_ops_progress",
+      "boardId": "brd_ops",
+      "name": "In Progress",
+      "position": 2,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "col_ops_waiting",
+      "boardId": "brd_ops",
+      "name": "Waiting",
+      "position": 3,
+      "color": "#ef4444"
+    },
+    {
+      "id": "col_ops_done",
+      "boardId": "brd_ops",
+      "name": "Done",
+      "position": 4,
+      "color": "#10b981"
+    },
+    {
+      "id": "col_cli_backlog",
+      "boardId": "brd_clients",
+      "name": "Backlog",
+      "position": 0,
+      "color": "#64748b"
+    },
+    {
+      "id": "col_cli_discovery",
+      "boardId": "brd_clients",
+      "name": "Discovery",
+      "position": 1,
+      "color": "#06b6d4"
+    },
+    {
+      "id": "col_cli_build",
+      "boardId": "brd_clients",
+      "name": "Build",
+      "position": 2,
+      "color": "#a855f7"
+    },
+    {
+      "id": "col_cli_review",
+      "boardId": "brd_clients",
+      "name": "Client Review",
+      "position": 3,
+      "color": "#f97316"
+    },
+    {
+      "id": "col_cli_done",
+      "boardId": "brd_clients",
+      "name": "Done",
+      "position": 4,
+      "color": "#22c55e"
+    }
+  ],
+  "cards": [
+    {
+      "id": "crd_reception",
+      "boardId": "brd_ops",
+      "columnId": "col_ops_progress",
+      "position": 0,
+      "title": "Refresh reception layout",
+      "description": "Update seating plan, visitor signage, and front desk checklist.",
+      "assigneeId": "usr_design",
+      "reporterId": "usr_ops",
+      "priority": "High",
+      "status": "In Progress",
+      "tags": [
+        "Facilities",
+        "Brand"
+      ],
+      "startDate": "2026-05-18",
+      "dueDate": "2026-05-26",
+      "estimateHours": 10,
+      "progress": 55,
+      "checklist": [
+        {
+          "id": "chk_1",
+          "text": "Confirm layout measurements",
+          "done": true
+        },
+        {
+          "id": "chk_2",
+          "text": "Approve signage copy",
+          "done": false
+        },
+        {
+          "id": "chk_3",
+          "text": "Schedule installation",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "crd_tax",
+      "boardId": "brd_ops",
+      "columnId": "col_ops_week",
+      "position": 0,
+      "title": "Prepare monthly tax package",
+      "description": "Collect invoices, reconcile bank statement, and export summary for accountant review.",
+      "assigneeId": "usr_finance",
+      "reporterId": "usr_admin",
+      "priority": "Urgent",
+      "status": "This Week",
+      "tags": [
+        "Finance",
+        "Compliance"
+      ],
+      "startDate": "2026-05-20",
+      "dueDate": "2026-05-28",
+      "estimateHours": 8,
+      "progress": 20,
+      "checklist": [
+        {
+          "id": "chk_4",
+          "text": "Collect supplier invoices",
+          "done": true
+        },
+        {
+          "id": "chk_5",
+          "text": "Reconcile bank statement",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "crd_contractors",
+      "boardId": "brd_ops",
+      "columnId": "col_ops_waiting",
+      "position": 0,
+      "title": "Confirm MEP contractor schedule",
+      "description": "Call maintenance vendor and confirm electricity backup inspection window.",
+      "assigneeId": "usr_ops",
+      "reporterId": "usr_admin",
+      "priority": "Medium",
+      "status": "Waiting",
+      "tags": [
+        "Vendor",
+        "Maintenance"
+      ],
+      "startDate": "2026-05-19",
+      "dueDate": "2026-05-24",
+      "estimateHours": 3,
+      "progress": 40,
+      "checklist": [],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "crd_onboarding",
+      "boardId": "brd_ops",
+      "columnId": "col_ops_backlog",
+      "position": 0,
+      "title": "New employee onboarding template",
+      "description": "Create repeatable onboarding checklist for Sanaa Office employees.",
+      "assigneeId": "usr_hr",
+      "reporterId": "usr_admin",
+      "priority": "Medium",
+      "status": "Backlog",
+      "tags": [
+        "HR",
+        "Template"
+      ],
+      "startDate": "2026-05-22",
+      "dueDate": "2026-06-05",
+      "estimateHours": 6,
+      "progress": 0,
+      "checklist": [],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "crd_crescent_discovery",
+      "boardId": "brd_clients",
+      "columnId": "col_cli_discovery",
+      "position": 0,
+      "title": "Crescent Interiors discovery workshop",
+      "description": "Map current customer intake flow and define CRM fields.",
+      "assigneeId": "usr_sales",
+      "reporterId": "usr_projects",
+      "priority": "High",
+      "status": "Discovery",
+      "tags": [
+        "CRM",
+        "Workshop"
+      ],
+      "crmDealId": "deal_crescent",
+      "startDate": "2026-05-21",
+      "dueDate": "2026-05-27",
+      "estimateHours": 12,
+      "progress": 35,
+      "checklist": [
+        {
+          "id": "chk_6",
+          "text": "Send agenda",
+          "done": true
+        },
+        {
+          "id": "chk_7",
+          "text": "Capture current pipeline stages",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "crd_noor_mockups",
+      "boardId": "brd_clients",
+      "columnId": "col_cli_build",
+      "position": 0,
+      "title": "Al Noor portal dashboard mockups",
+      "description": "Design admin dashboard cards and reporting layout.",
+      "assigneeId": "usr_design",
+      "reporterId": "usr_projects",
+      "priority": "High",
+      "status": "Build",
+      "tags": [
+        "Design",
+        "Dashboard"
+      ],
+      "crmDealId": "deal_noor",
+      "startDate": "2026-05-19",
+      "dueDate": "2026-05-29",
+      "estimateHours": 16,
+      "progress": 60,
+      "checklist": [],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "crd_bayt_invoice",
+      "boardId": "brd_clients",
+      "columnId": "col_cli_review",
+      "position": 0,
+      "title": "Bayt Digital launch invoice",
+      "description": "Prepare final invoice after launch acceptance.",
+      "assigneeId": "usr_finance",
+      "reporterId": "usr_projects",
+      "priority": "Medium",
+      "status": "Client Review",
+      "tags": [
+        "Finance",
+        "Launch"
+      ],
+      "crmDealId": "deal_bayt",
+      "startDate": "2026-05-18",
+      "dueDate": "2026-05-23",
+      "estimateHours": 2,
+      "progress": 80,
+      "checklist": [],
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc_crescent",
+      "name": "Crescent Interiors",
+      "industry": "Interior Design",
+      "website": "crescent.example",
+      "ownerId": "usr_sales",
+      "status": "Active",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "acc_noor",
+      "name": "Al Noor Foundation",
+      "industry": "Nonprofit",
+      "website": "alnoor.example",
+      "ownerId": "usr_sales",
+      "status": "Active",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "acc_bayt",
+      "name": "Bayt Digital",
+      "industry": "Technology",
+      "website": "baytdigital.example",
+      "ownerId": "usr_sales",
+      "status": "Active",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "con_samir",
+      "accountId": "acc_crescent",
+      "name": "Samir Haddad",
+      "email": "samir@crescent.example",
+      "phone": "+967 777 010 010",
+      "role": "Operations Sponsor",
+      "ownerId": "usr_sales",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "con_huda",
+      "accountId": "acc_noor",
+      "name": "Huda Saleh",
+      "email": "huda@alnoor.example",
+      "phone": "+967 777 020 020",
+      "role": "Program Director",
+      "ownerId": "usr_sales",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "con_adel",
+      "accountId": "acc_bayt",
+      "name": "Adel Mansour",
+      "email": "adel@baytdigital.example",
+      "phone": "+967 777 030 030",
+      "role": "CEO",
+      "ownerId": "usr_sales",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead_saba",
+      "company": "Saba Logistics",
+      "contactName": "Rasha Amin",
+      "email": "rasha@saba.example",
+      "phone": "+967 777 040 040",
+      "source": "Referral",
+      "score": 78,
+      "stage": "New",
+      "ownerId": "usr_sales",
+      "nextStep": "Schedule discovery call",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "lead_green",
+      "company": "Green Gate Trading",
+      "contactName": "Khaled Noman",
+      "email": "khaled@greengate.example",
+      "phone": "+967 777 050 050",
+      "source": "Website",
+      "score": 64,
+      "stage": "Contacted",
+      "ownerId": "usr_sales",
+      "nextStep": "Send CRM brochure",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal_crescent",
+      "accountId": "acc_crescent",
+      "contactId": "con_samir",
+      "name": "CRM rollout for Crescent Interiors",
+      "value": 18500,
+      "probability": 70,
+      "stage": "Proposal",
+      "status": "Open",
+      "ownerId": "usr_sales",
+      "closeDate": "2026-06-10",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "deal_noor",
+      "accountId": "acc_noor",
+      "contactId": "con_huda",
+      "name": "Al Noor donor portal dashboard",
+      "value": 32000,
+      "probability": 55,
+      "stage": "Negotiation",
+      "status": "Open",
+      "ownerId": "usr_sales",
+      "closeDate": "2026-06-22",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "deal_bayt",
+      "accountId": "acc_bayt",
+      "contactId": "con_adel",
+      "name": "Bayt Digital launch support",
+      "value": 9200,
+      "probability": 90,
+      "stage": "Won",
+      "status": "Won",
+      "ownerId": "usr_sales",
+      "closeDate": "2026-05-24",
+      "closedAt": "2026-05-18T09:00:00.000Z",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "com_1",
+      "entityType": "card",
+      "entityId": "crd_reception",
+      "userId": "usr_ops",
+      "body": "Please keep visitor path clear for deliveries.",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "com_2",
+      "entityType": "deal",
+      "entityId": "deal_crescent",
+      "userId": "usr_sales",
+      "body": "Client wants account/contact import in phase one.",
+      "createdAt": "2026-05-20T23:25:08.327Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act_1",
+      "type": "seed",
+      "entityType": "workspace",
+      "entityId": "sanaa",
+      "userId": "usr_admin",
+      "message": "Sanaa Office CRM workspace created.",
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "meta": {}
+    }
+  ],
+  "automations": [
+    {
+      "id": "auto_done_progress",
+      "name": "When a card moves to Done, set progress to 100%",
+      "trigger": "card_moved_to_done",
+      "action": "set_card_progress_100",
+      "enabled": true,
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "auto_card_status",
+      "name": "When a card moves columns, update status to the column name",
+      "trigger": "card_moved_columns",
+      "action": "sync_card_status_to_column",
+      "enabled": true,
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "auto_deal_won",
+      "name": "When a deal moves to Won, mark status as Won and stamp close time",
+      "trigger": "deal_stage_won",
+      "action": "close_deal_won",
+      "enabled": true,
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    },
+    {
+      "id": "auto_deal_lost",
+      "name": "When a deal moves to Lost, mark status as Lost",
+      "trigger": "deal_stage_lost",
+      "action": "close_deal_lost",
+      "enabled": true,
+      "createdAt": "2026-05-20T23:25:08.327Z",
+      "updatedAt": "2026-05-20T23:25:08.327Z"
+    }
+  ]
+}
